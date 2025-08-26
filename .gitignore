@@ -1,0 +1,18 @@
+# Xcode
+DerivedData/
+*.xcuserdatad/
+*.xccheckout
+*.xcscmblueprint
+
+# SwiftPM
+.build/
+.swiftpm/xcode/package.xcworkspace/xcuserdata/
+
+# macOS
+.DS_Store
+
+# App data
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
+
